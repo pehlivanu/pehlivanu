@@ -13,6 +13,7 @@ I specialize in building scalable, enterprise-grade applications. With over a de
 ### 🚀 Featured Work
 - **[Filmpire Microservices Platform](https://github.com/pehlivanu/filmpire-microservices)**: A massive microservice architecture featuring 8 Spring Boot 3 services, API Gateway, Eureka discovery, Spring AI, and Next.js/React Native frontends.
 - **[Defense Asset Manager](https://github.com/pehlivanu/defense-asset-manager)**: Enterprise-grade React 19 application demonstrating strict frontend architecture (Zustand, OpenAPI contract-first, MSW).
+- **[Portfolio Site](https://github.com/pehlivanu/portfolio-site)**: Highly interactive, production-ready developer portfolio built with Next.js and Tailwind CSS (powers liviuionesi.vercel.app).
 - **[DevOps Toolchain Showcase](https://github.com/pehlivanu/devops-toolchain-showcase)**: Fully containerized Jenkins + JFrog CI/CD platform using Podman and Gradle `maven-publish`.
 - **[DevFlow](https://github.com/pehlivanu/devflow)**: Community-driven Q&A platform built with Next.js 14, Server Actions, and MongoDB.
 
