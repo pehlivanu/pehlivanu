@@ -18,7 +18,7 @@ I specialize in building scalable, enterprise-grade applications. With over a de
 - **[DevFlow](https://github.com/pehlivanu/devflow)**: Community-driven Q&A platform built with Next.js 14, Server Actions, and MongoDB.
 
 ### 🌐 Connect with Me
-- **Portfolio**: [liviuionesi.vercel.app](https://liviuionesi.vercel.app/)
+- **Portfolio**: [liviuionesi.com](https://liviuionesi.com)
 - **LinkedIn**: [Liviu Ionesi](https://www.linkedin.com/in/liviu-ionesi)
 
 ---
