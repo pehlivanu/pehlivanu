@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Liviu Ionesi
+# Hello, I'm Liviu Ionesi
 
-**Senior Fullstack Engineer & Architect** based in Stuttgart, Germany.
+**Lead Developer** based in Stuttgart, Germany.
 
 I specialize in building scalable, enterprise-grade applications. With over a decade of experience across the automotive and fintech sectors, I bridge the gap between robust backend architectures and highly polished, modern frontends.
 
